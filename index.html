@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Matcha Lovers Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page">
+  <div class="page__inner">
+    <!-- 상단 로고 / 타이틀 영역 -->
+    <header class="header">
+      <div class="header__left">
+        <div class="header__badge">
+  <span class="header__badge-text">
+    I ❤<br>MATCHA
+  </span>
+</div>
+
+        <div class="header__title-wrap">
+  <h1 class="header__title">Matcha Lovers Guide</h1>
+
+  <!-- 🔗 섹션 이동 링크 -->
+ <nav class="nav">
+  <a href="#picks">희은 pick✨</a>
+  <a href="#seoul">서울</a>
+  <a href="#gyeonggi">경기</a>
+  <a href="#brands">브랜드 제품</a>
+</nav>
+
+
+  <!-- 설명 문장 -->
+  <p class="header__desc">
+    말차에 진심인 사람들을 위한 작은 가이드입니다.<br />
+    직접 가 보고 마음에 들었던 말차 디저트들을 정리했습니다.<br />
+    사진에 마우스를 올리면 말차에 중독된 마음 (햄쮜)이 함께 나타납니다 🍵
+  </p>
+</div>
+
+      </div>
+
+      <div class="header__emoji">
+        ❤️
+      </div>
+      <button class="toggle-btn" id="modeToggle">다크모드</button>
+    </header>
+
+    <main class="main">
+      <!-- 희은 pick -->
+      <section class="section section--block section--picks" id="picks">
+        <h2 class="section__title">희은 pick✨</h2>
+        <p class="section__subtitle">가장 자주 생각나는 말차 디저트 3가지</p>
+
+        <div class="section__row">
+          <!-- 카드 1: 커피 케어라벨 -->
+<article class="card" data-region="gyeonggi">
+  <div class="card__image-wrap image-toggle">
+    <img src="커피케어라벨.jpg" class="image-toggle__front" alt="커피 케어라벨 말차 디저트 이미지" />
+    <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지" />
+  </div>
+  <h3 class="card__title">커피 케어라벨</h3>
+  <button
+    class="card__btn card__btn--map"
+    type="button"
+    data-map-url="https://maps.app.goo.gl/SoxEKWsQQ4RYfeDY9"
+  >
+    지도열기
+  </button>
+</article>
+
+<!-- 카드 2: 카페 레이어드 -->
+<article class="card" data-region="seoul">
+  <div class="card__image-wrap image-toggle">
+    <img src="카페레이어드.jpg" class="image-toggle__front" alt="카페레이어드 이미지"/>
+    <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지"/>
+  </div>
+  <h3 class="card__title">카페 레이어드</h3>
+  <button
+    class="card__btn card__btn--map"
+    type="button"
+    data-map-url="https://maps.app.goo.gl/y9XWbMDVD7dhpTep7"
+  >
+    지도열기
+  </button>
+</article>
+
+
+          <!-- 카드 3 -->
+          <article class="card" data-region="franchise">
+            <div class="card__image-wrap image-toggle">
+              <img src="투썸플레이스 말차아이스박스.jpg" class="image-toggle__front" alt="투썸플레이스 말차아이스박스 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지"/>
+            </div>
+            <h3 class="card__title">투썸 말차 아이스박스</h3>
+          </article>
+        </div>
+      </section>
+
+      <!-- 경기 카테고리 -->
+      <section class="section section--block" id="gyeonggi">
+        <h2 class="section__title">경기</h2>
+        <p class="section__subtitle">근교에서 즐기는 말차 디저트 카페</p>
+
+        <div class="section__row">
+          <article class="card" data-region="gyeonggi">
+            <div class="card__image-wrap image-toggle">
+              <img src="커피케어라벨.jpg" class="image-toggle__front"  alt="커피케어라벨 이미지"/>
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지"/>
+            </div>
+            <h3 class="card__title">커피 케어라벨</h3>
+            <p class="card__text">바삭쫄깃한 크로플이 미친맛,, 인생디저트 카페입니다. 가을에는 무화과크로플도 꼭 드셔보세요!! 사랑스러운 인생 1위 크로플입니다</p>
+            <button class="card__btn card__btn--map" type="button" 
+             data-map-url="https://maps.app.goo.gl/SoxEKWsQQ4RYfeDY9">지도열기</button>
+          </article>
+
+          <article class="card" data-region="gyeonggi">
+            <div class="card__image-wrap image-toggle">
+              <img src="평지담.jpg" class="image-toggle__front" alt="평지담 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지"/>
+            </div>
+            <h3 class="card__title">평지담</h3>
+            <p class="card__text"> 조용한 분위기에서 천천히 즐기기 좋은 말차 디저트로, 너무 달지 않으면서 말차맛이 오래 남는 느낌이에요. 말차플루트 강추! </p>
+            <button class="card__btn card__btn--map" type="button"
+            data-map-url="https://maps.app.goo.gl/zqQ9M1g7YecnZAMj9">지도열기</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- 서울 카테고리 -->
+      <section class="section section--block" id="seoul">
+        <h2 class="section__title">서울</h2>
+        <p class="section__subtitle">서울에서 즐기는 말차 디저트 카페</p>
+
+        <div class="section__row">
+          <article class="card" data-region="seoul">
+            <div class="card__image-wrap image-toggle">
+              <img src="카페레이어드.jpg" class="image-toggle__front" alt="카페레이어드 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지" />
+            </div>
+            <h3 class="card__title">카페 레이어드</h3>
+            <p class="card__text"> 부드러운 시트 사이에 진한 말차 크림이 층층이 쌓여 있는 케이크로, 한 입에 말차의 쌉쌀함과 버터 향이 같이 올라오는 타입이에요. </p>
+            <button class="card__btn card__btn--map" type="button"
+            data-map-url="https://maps.app.goo.gl/y9XWbMDVD7dhpTep7">지도열기</button>
+          </article>
+
+          <article class="card" data-region="seoul">
+            <div class="card__image-wrap image-toggle">
+              <img src="5 to 7.jpg" class="image-toggle__front" alt="5 to 7 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지" />
+            </div>
+            <h3 class="card__title">5 to 7</h3>
+            <p class="card__text"> 은은한 말차 풍미와 부드러운 크림이 조화로운 디저트로, 무거운 단맛보다는 말차 향이 오래 남는 스타일이에요. </p>
+            <button class="card__btn card__btn--map" type="button"
+             data-map-url="https://maps.app.goo.gl/inQ7nfh6Mh3j6eSt8">지도열기</button>
+          </article>
+
+          <article class="card" data-region="seoul">
+            <div class="card__image-wrap image-toggle">
+              <img src="교토퍼펙트말차.jpg" class="image-toggle__front" alt="교토퍼펙트말차 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지" />
+            </div>
+            <h3 class="card__title">교토 퍼펙트 말차</h3>
+            <p class="card__text"> 이름처럼 말차에 진심인 곳으로, 쌉쌀한 말차 맛이 진하게 살아 있어 일상에서 교토 감성을 느끼고 싶을 때 떠오르는 곳이에요. </p>
+            <button class="card__btn card__btn--map" type="button"
+            data-map-url="https://maps.app.goo.gl/ctxgZxQ7ortpyi3C7">지도열기</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- 브랜드 제품 -->
+      <section class="section section--block" id="brands">
+        <h2 class="section__title">브랜드 제품</h2>
+        <p class="section__subtitle">편의점·카페에서 쉽게 만날 수 있는 말차 디저트</p>
+
+        <div class="section__row">
+          <article class="card" data-region="franchise">
+            <div class="card__image-wrap image-toggle">
+              <img src="랄라스윗저당말차아이스크림.jpg" class="image-toggle__front" alt="랄라스윗저당말차아이스크림 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지" />
+            </div>
+            <h3 class="card__title">랄라스윗 저당말차아이스크림</h3>
+            <p class="card__text"> 설탕이 적게 들어가 있어 더 깔끔하게 느껴지는 말차 아이스크림이에요. 단맛보다 말차의 향과 쌉쌀함이 또렷하게 느껴져요. </p>
+          </article>
+
+          <article class="card" data-region="franchise">
+            <div class="card__image-wrap image-toggle">
+              <img src="투썸플레이스 말차아이스박스.jpg" class="image-toggle__front" alt="투썸플레이스 말차아이스박스 이미지" />
+              <img src="햄쮜.jpg" class="image-toggle__back" alt="햄쮜 이미지" />
+            </div>
+            <h3 class="card__title">투썸 말차 아이스박스</h3>
+            <p class="card__text"> 초콜릿 크럼과 말차 크림이 층층이 쌓여 있어서, 달콤함과 쌉쌀함을 한 번에 느끼고 싶을 때 찾게 되는 메뉴예요. </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 방명록 -->
+      <section class="section section--block section--guest">
+        <h2 class="section__title">방명록✏️</h2>
+        <p class="section__subtitle">오늘의 방명록을 남겨주세요 :)</p>
+        <div class="guest">
+         
+<!-- ⭐⭐⭐ 방명록 입력창 (닉네임 + 내용) ⭐⭐⭐ -->
+<!-- ⭐⭐⭐ 방명록 입력창 (닉네임 + 내용) ⭐⭐⭐ -->
+<div class="guest-form">
+  <h3 class="guest-form__title">방명록 남기기</h3>
+
+  <!-- 닉네임 Label -->
+  <label for="guestName" class="guest-form__label">닉네임</label>
+
+  <div class="guest-form__row">
+    <input
+      type="text"
+      id="guestName"
+      class="guest-form__input guest-form__input--name"
+      placeholder="닉네임 (예: 말차러버)"
+      required
+    />
+    <button id="guestSubmit" class="guest-form__btn">
+      등록하기
+    </button>
+  </div>
+
+  <!-- 내용 Label -->
+  <label for="guestInput" class="guest-form__label">내용</label>
+
+  <textarea
+    id="guestInput"
+    class="guest-form__input guest-form__input--text"
+    rows="3"
+    placeholder="하고 싶은 말을 입력해 주세요 :)"
+    required
+  ></textarea>
+
+  <ul id="guestList" class="guest-form__list"></ul>
+</div>
+<!-- ⭐⭐⭐ 방명록 입력창 끝 ⭐⭐⭐ -->
+
+          <div class="guest__image image-toggle" id="guestImage">
+  <img src="캐캐체.jpg" class="image-toggle__front" alt="캐캐체1 이미지" />
+  <img src="캐캐체2.jpg" class="image-toggle__back" alt="캐캐체2 이미지" />
+</div>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__text">
+        말차에 진심인 사람이 정리한, 최고의 말차 디저트 카페 가이드 🍵
+      </p>
+    </footer>
+  </div>
+  <button type="button" class="guest__stop-btn" id="stopGuestImage">
+  사진 자동전환 멈추기
+</button>
+<section class="section section--block" id="apiSection">
+  <h2 class="section__title">온라인 말차 소식</h2>
+  <p class="section__subtitle">외부 JSON API에서 불러온 데이터</p>
+
+  <div class="section__row" id="apiCards">
+    <!-- JS에서 카드들이 여기로 들어옴 -->
+  </div>
+
+  <p class="section__error" id="apiError" aria-live="polite"></p>
+</section>
+
+  <script src="app.js"></script>
+</body>
+</html>

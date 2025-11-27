@@ -1,0 +1,540 @@
+/* =========================
+   기본 설정 & 컬러 변수
+   ========================= */
+:root {
+  --matcha-bg: #edf6e5;        /* 연한 말차 */
+  --matcha-deep: #6f8d5e;      /* 박스용 진한 말차 */
+  --matcha-mid: #9abf7f;       /* 중간 말차 */
+  --pink-main: #f7b9c9;        /* 메인 핑크 */
+  --pink-light: #ffe1eb;       /* 연핑크 */
+  --text-main: #304030;
+  --white: #fff4dd;
+  --shadow-soft: 0 4px 10px rgba(0, 0, 0, 0.08);
+  --radius-large: 24px;
+  --radius-pill: 999px;
+  --transition-fast: 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Noto Sans KR",
+    sans-serif;
+  color: var(--text-main);
+  /* 형님 배경 이미지 위치/이름에 맞게 수정 */
+  background-image: url("배경.jpg");
+  background-repeat: repeat;
+  background-size: 1000px;
+}
+
+/* =========================
+   페이지 래퍼
+   ========================= */
+
+.page__inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 12px 30px;
+}
+
+/* =========================
+   헤더 (중복 통합 버전)
+   ========================= */
+
+.header {
+  position: sticky;      /* 스크롤해도 상단에 붙어 있게 */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+
+  background: rgba(237, 246, 229, 0.9);
+  backdrop-filter: blur(4px);
+  border-radius: 0 0 24px 24px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  padding: 12px 20px 18px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.header__left {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.header__badge {
+  background-color: var(--white);
+  border-radius: var(--radius-large);
+  border: 2px solid var(--matcha-deep);
+  padding: 10px 12px;
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+  min-width: 52px;
+  line-height: 1.3;
+}
+
+.header__badge-text {
+  line-height: 1.1;  /* 줄 간격 살짝 조정 */
+  display: inline-block;
+  text-align: center; /* 가운데 정렬 */
+}
+
+/* 제목·링크·설명 컨테이너 */
+.header__title-wrap {
+  display: flex;
+  flex-direction: column;
+    align-items: center;    /* ← 가로 가운데 정렬 */
+  text-align: center;     /* ← 내부 텍스트도 가운데 */
+  margin-left: 20px;         /* ← 전체 오른쪽 이동 */
+}
+
+/* 제목 */
+.header__title {
+  margin: 0 0 4px;
+  font-size: 40px;
+  font-weight: 900;
+  color: #304f28;
+}
+
+/* 하트 이모지 */
+.header__emoji {
+  font-size: 110px;
+  align-self: flex-start;
+  margin-left: 40px;
+  margin-top: -40px;
+}
+
+/* 설명 문단 기본 스타일 */
+.header__desc {
+  margin: 12px 0 0 0;
+  padding: 0;
+  text-indent: 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #304030;
+  max-width: 520px;
+  white-space: normal;
+}
+
+/* =========================
+   공통 섹션 스타일
+   ========================= */
+
+.main {
+  margin-top: 16px;
+}
+
+/* 큰 초록 박스 */
+.section--block {
+  background-color: #86b57c;
+  border-radius: var(--radius-large);
+  padding: 12px 10px 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* 희은 pick 박스 좀 더 밝은 말차 */
+.section--picks {
+  background-color: #7ea973;
+}
+
+/* 섹션 제목 */
+.section__title {
+  display: inline-block;
+  margin: 0 0 6px;
+  padding: 20px 80px;
+  background-color: var(--pink-main);
+  border-radius: var(--radius-pill);
+  font-size: 30px;
+  font-weight: 700;
+  color: #3e2a35;
+}
+
+/* 섹션 서브타이틀 */
+.section__subtitle {
+  margin: 0 0 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fdfdfd;
+}
+
+/* 카드가 들어가는 한 줄 - GRID 버전 */
+.section__row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3단 */
+  gap: 16px;
+}
+
+/* =========================
+   카드 스타일
+   ========================= */
+
+.card {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 12px 12px 14px;
+  box-shadow: var(--shadow-soft);
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.card__image-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+.card__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.card__text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* 지도 버튼 (핑크 필) */
+.card__btn {
+  margin-top: 4px;
+  align-self: center;
+  padding: 10px 40px;
+  font-size: 20px;
+  border-radius: var(--radius-pill);
+  border: none;
+  cursor: pointer;
+  background-color: var(--pink-main);
+  color: #3e2a35;
+  font-weight: 600;
+  transition: background-color var(--transition-fast),
+    transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.card__btn:hover {
+  background-color: var(--pink-light);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   이미지 hover 시 햄쮜로 전환
+   ========================= */
+
+.image-toggle {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-toggle__front,
+.image-toggle__back {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.4s ease;
+}
+
+/* 뒷이미지(햄쮜)는 처음에 안 보이게 */
+.image-toggle__back {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+/* hover 했을 때 햄쮜 등장 */
+.image-toggle:hover .image-toggle__back {
+  opacity: 1;
+}
+
+.image-toggle:hover .image-toggle__front {
+  opacity: 0;
+}
+
+/* JS로 자동 전환할 때 사용하는 상태 클래스 */
+.image-toggle.is-flipped .image-toggle__back {
+  opacity: 1;
+}
+
+.image-toggle.is-flipped .image-toggle__front {
+  opacity: 0;
+}
+
+/* =========================
+   방명록 영역
+   ========================= */
+
+.section--guest {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.guest {
+  display: flex;
+  gap: 10px;
+}
+
+.guest__message {
+  flex: 1;
+  background-color: var(--pink-light);
+  border-radius: var(--radius-large);
+  padding: 10px;
+  font-size: 30px;
+}
+
+.guest__image {
+  width: 500px;
+  flex-shrink: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.guest__stop-btn {
+  margin-top: 8px;
+  margin-left: 48%;
+  padding: 6px 10px;        /* 🔹 버튼 크기 더 작게 */
+  font-size: 0.8rem;        /* 🔹 글씨도 조금 작게 */
+  border-radius: 8px;       /* 🔹 작고 단단한 느낌 */
+  border: none;
+
+  background-color: #2f4f2f; /* 🔥 진한 말차색 (딥그린) */
+  color: #ffffff;            /* 🔥 흰 폰트 */
+
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.guest__stop-btn:hover {
+  background-color: #3d5f3d; /* 🔹 말차색 밝게 */
+  transform: translateY(-2px);
+}
+
+
+/* 방명록 입력 영역 */
+.guest-form {
+  margin-top: 5px;
+  background-color: var(--pink-light);
+  padding: 16px;
+  border-radius: var(--radius-large);
+  box-shadow: var(--shadow-soft);
+  flex: 1.2; /* 기본 1 → 더 넓게 */
+  max-width: 500px;
+}
+
+.guest-form__title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.guest-form__input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.guest-form__btn {
+  background-color: var(--matcha-mid);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.guest-form__btn:hover {
+  background-color: var(--matcha-deep);
+}
+
+.guest-form__list {
+  margin-top: 20px;
+  padding-left: 16px;
+  font-size: 12px;
+  color: var(--text-main);
+}
+
+/* =========================
+   푸터
+   ========================= */
+
+.footer {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.footer__text {
+  font-size: 30px;
+  margin: 0;
+}
+
+/* =========================
+   반응형 (3단 → 2단 → 1단)
+   ========================= */
+
+/* 태블릿: 2개씩 */
+@media (max-width: 768px) {
+  .section__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 모바일 좁은 화면: 1개씩 */
+@media (max-width: 480px) {
+  .page__inner {
+    max-width: 100%;
+  }
+
+  .section__row {
+    grid-template-columns: 1fr;
+  }
+
+  .guest {
+    flex-direction: column;
+  }
+
+  .guest__image {
+    align-self: center;
+    width: 60%;
+    margin-left: auto;
+  }
+}
+
+/* ------------------- */
+/*   NAV FLEX MENU     */
+/* ------------------- */
+
+.nav {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* 예전 .header__hero-links a 스타일 그대로 */
+.nav a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 22px;
+  color: #ff1b7a;
+  padding: 2px 6px;
+  border-radius: 999px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav a:hover {
+  background-color: #ffe1eb;
+  color: #3e2a35;
+}
+
+/* =========================
+   다크 모드 토글 버튼
+   ========================= */
+
+.toggle-btn {
+  position: fixed;
+  top: 170px;
+  right: 24px;
+  z-index: 1000;
+
+  padding: 6px 12px;
+  background: var(--matcha-mid);
+  color: white;
+  border-radius: 6px;
+  border: 1px solid #085f1b;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.toggle-btn:hover {
+  transform: translateY(-1px);
+  background-color: #264d2b;
+}
+
+/* =========================
+   다크 모드
+   ========================= */
+
+body.dark {
+  background-image: none;
+  background-color: #121813;
+  color: #f4f7f1;
+}
+
+/* 초록 박스들 어둡게 */
+body.dark .section--block {
+  background-color: #202a20;
+}
+
+/* 카드 박스 */
+body.dark .card {
+  background-color: #1f2520;
+  color: #f4f7f1;
+}
+
+/* 헤더 */
+body.dark .header {
+  background: rgba(12, 17, 12, 0.95);
+}
+
+/* 방명록 박스들 */
+body.dark .guest__message,
+body.dark .guest-form {
+  background-color: #2a3330;
+  color: #f4f7f1;
+}
+
+/* 메뉴 링크 색상 */
+body.dark .nav a {
+  color: #ffb3d0;
+}
+
+body.dark .nav a:hover {
+  background-color: #803754;
+  color: #fff;
+}
+
+/* =========================
+   header 설명문 페이드인
+   ========================= */
+.header__desc {
+  opacity: 0;
+  transition: opacity 1s ease;   /* 서서히 나타나는 효과 */
+}
+
+.header__desc.show {
+  opacity: 1;
+}
+.section__error {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: #b00020;
+}
